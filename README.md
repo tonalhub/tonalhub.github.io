@@ -1,4 +1,4 @@
-# Tonal Hub
+# TonalHub
 
 The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools and documents from the
 [TonalScript](https://tonalscript.com) project.
