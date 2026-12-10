@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tonal Hub — open materials from TonalScript</title>
+<meta name="description" content="Open tools and documents from the TonalScript project: Tonal Pad, the TonalScript grammar and an AI prompt.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23000%22/%3E%3Crect x=%226%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23ff9000%22/%3E%3Crect x=%2217%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23333%22/%3E%3Crect x=%226%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23333%22/%3E%3Crect x=%2217%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23ff9000%22/%3E%3C/svg%3E">
+<style>
+:root{--bg:#000;--card:#141414;--line:#2a2a2a;--fg:#f2f2f2;--dim:#9a9a9a;--accent:#ff9000}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:56rem;margin:0 auto;padding:3.5rem 1.25rem 2rem}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.05;margin:0 0 .6rem;letter-spacing:-.02em}
+h1 span{background:var(--accent);color:#000;border-radius:.4rem;padding:0 .3rem;margin-left:.15rem}
+.lead{color:var(--dim);font-size:1.1rem;max-width:40rem;margin:0 0 2.5rem}
+.lead a{color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem;display:flex;flex-direction:column}
+.card h2{margin:0 0 .4rem;font-size:1.25rem}
+.card p{margin:0 0 1rem;color:var(--dim);flex:1}
+.tag{display:inline-block;font-size:.75rem;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:0 .5rem;margin-bottom:.75rem;align-self:flex-start}
+.links{display:flex;gap:.5rem;flex-wrap:wrap}
+.links a{color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:.6rem;padding:.4rem .75rem;font-size:.95rem}
+.links a.go{background:var(--accent);border-color:var(--accent);color:#000;font-weight:600}
+.links a:hover{border-color:var(--accent)}
+.links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{max-width:56rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line)}
+footer a{color:var(--fg)}
+</style>
+</head>
+<body>
+<main>
+<h1>Tonal <span>Hub</span></h1>
+<p class="lead">Open tools and documents from <a href="https://tonalscript.com">TonalScript</a>, the text language for music. Use them, study them and build on them under the license each one carries.</p>
+<div class="grid">
+  <section class="card">
+    <span class="tag">MIT</span>
+    <h2>Tonal Pad</h2>
+    <p>Your computer keyboard as a MIDI instrument. Play scale degrees and chords by function (T, S, D, Tp, DD) with live Roman numerals, record the steps and save a MIDI file.</p>
+    <div class="links"><a class="go" href="tonal-pad/">Open</a><a href="https://github.com/tonalhub/tonal-pad">Source</a></div>
+  </section>
+  <section class="card">
+    <span class="tag">CC BY 4.0</span>
+    <h2>TonalScript grammar</h2>
+    <p>The complete language: notes, rhythm, chords and functions, staves, lyrics, form, drums and guitar TAB.</p>
+    <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md">Read</a><a href="https://github.com/tonalhub/tonalscript">Repository</a></div>
+  </section>
+  <section class="card">
+    <span class="tag">MIT</span>
+    <h2>AI prompt</h2>
+    <p>A prompt that teaches ChatGPT, Claude, Gemini and other assistants to write TonalScript.</p>
+    <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md">Read</a></div>
+  </section>
+</div>
+</main>
+<footer>"TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos. Write and play music in the <a href="https://app.tonalscript.com">TonalScript editor</a>.</footer>
+</body>
+</html>
