@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TonalHub — open materials from TonalScript</title>
+<title>TonalHub — Music, Code, Human</title>
 <meta name="description" content="Open tools and documents from the TonalScript project: Tonal Pad, the TonalScript grammar and an AI prompt.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23f5f6f8%22/%3E%3Crect x=%226%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3Crect x=%2217%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%226%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%2217%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3C/svg%3E">
 <style>
@@ -16,6 +16,8 @@ h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.05;margin:0 0 .6rem;letter-s
 h1 .mark{display:inline-grid;grid-template-columns:1fr 1fr;gap:.12em;width:.8em;height:.8em;margin-right:.3em;vertical-align:-.02em}
 h1 .mark i{border-radius:.1em;background:var(--off)}
 h1 .mark i:nth-child(1),h1 .mark i:nth-child(4){background:var(--accent)}
+.slogan{font-size:clamp(1.15rem,3.2vw,1.5rem);font-weight:600;color:var(--accent);margin:0 0 .9rem;letter-spacing:.01em}
+@media (prefers-color-scheme:dark){.slogan{color:#7fa8ec}}
 .lead{color:var(--dim);font-size:1.1rem;max-width:40rem;margin:0 0 2.5rem}
 .lead a{color:var(--fg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1rem}
@@ -36,6 +38,7 @@ footer a{color:var(--fg)}
 <body>
 <main>
 <h1><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TonalHub</h1>
+<p class="slogan">Music, Code, Human</p>
 <p class="lead">Open tools and documents from <a href="https://tonalscript.com">TonalScript</a>, the text language for music. Use them, study them and build on them under the license each one carries.</p>
 <div class="grid">
   <section class="card">
@@ -56,8 +59,20 @@ footer a{color:var(--fg)}
     <p>A prompt that teaches ChatGPT, Claude, Gemini and other assistants to write TonalScript.</p>
     <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md">Read</a></div>
   </section>
+  <section class="card">
+    <span class="tag">Lab</span>
+    <h2>Spatial Score</h2>
+    <p>A piece as motion in tonal space. Voices move above a map of notes, and colour shows where the harmony stands in the key. Type or drop a TonalScript, score or MIDI file to see your own music.</p>
+    <div class="links"><a class="go" href="https://tonal-lab.vercel.app/spatial-score">Open</a></div>
+  </section>
+  <section class="card">
+    <span class="tag">Lab</span>
+    <h2>Tonal Atlas</h2>
+    <p>Music as a universe. Every piece is a star gathered in its key; fly into one and it becomes a solar system around its tonic. Learn the seventh-chord space in four steps.</p>
+    <div class="links"><a class="go" href="https://tonal-lab.vercel.app/tonal-atlas">Open</a></div>
+  </section>
 </div>
 </main>
-<footer>"TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos. Write and play music in the <a href="https://app.tonalscript.com">TonalScript editor</a>.</footer>
+<footer>Lab pages are experiments in progress and carry no open license yet. "TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos. Write and play music in the <a href="https://app.tonalscript.com">TonalScript editor</a>.</footer>
 </body>
 </html>
