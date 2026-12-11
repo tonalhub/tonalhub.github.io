@@ -20,6 +20,18 @@ h1 .mark i:nth-child(1),h1 .mark i:nth-child(4){background:var(--accent)}
 @media (prefers-color-scheme:dark){.slogan{color:#7fa8ec}}
 .lead{color:var(--dim);font-size:1.1rem;max-width:40rem;margin:0 0 2.5rem}
 .lead a{color:var(--fg)}
+.group{margin-top:2.75rem}
+.group:first-of-type{margin-top:0}
+.group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;margin-bottom:.35rem}
+.group-head h2{margin:0;font-size:1.6rem;letter-spacing:-.01em}
+.group-head a{color:var(--accent);font-weight:600;text-decoration:none;font-size:.95rem}
+.group-head a:hover{text-decoration:underline}
+.group-lead{color:var(--dim);margin:0 0 1rem;max-width:44rem}
+.sub-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;margin:1.75rem 0 .3rem}
+.sub-head h3{margin:0;font-size:1.25rem}
+.sub-head a{color:var(--accent);font-weight:600;text-decoration:none;font-size:.9rem}
+.sub-head a:hover{text-decoration:underline}
+.card h3{margin:0 0 .4rem;font-size:1.2rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem;display:flex;flex-direction:column}
 .card h2{margin:0 0 .4rem;font-size:1.25rem}
@@ -40,51 +52,65 @@ footer a{color:var(--fg)}
 <h1><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TonalHub</h1>
 <p class="slogan">Music, Code, Human</p>
 <p class="lead">Open tools and documents from <a href="https://tonalscript.com">TonalScript</a>, the text language for music. Use them, study them and build on them under the license each one carries.</p>
-<div class="grid">
-  <section class="card">
-    <span class="tag">MIT</span>
-    <h2>Tonal Pad</h2>
-    <p>Your computer keyboard as a MIDI instrument. Play scale degrees and chords by function (T, S, D, Tp, DD) with live Roman numerals, record the steps and save a MIDI file.</p>
-    <div class="links"><a class="go" href="tonal-pad/">Open</a><a href="https://github.com/tonalhub/tonal-pad">Source</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">CC BY 4.0</span>
-    <h2>TonalScript grammar</h2>
-    <p>The complete language: notes, rhythm, chords and functions, staves, lyrics, form, drums and guitar TAB.</p>
-    <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md">Read</a><a href="https://github.com/tonalhub/tonalscript">Repository</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">MIT</span>
-    <h2>AI prompt</h2>
-    <p>A prompt that teaches ChatGPT, Claude, Gemini and other assistants to write TonalScript.</p>
-    <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md">Read</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">Coming soon</span>
-    <h2>Tonal Academy</h2>
-    <p>Lessons where you learn TonalScript and harmony by changing real scores, with exercises checked by the same engine that plays them.</p>
-    <div class="links"><a class="go" href="https://academy.tonalscript.com/">Visit</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">In the editor</span>
-    <h2>Library</h2>
-    <p>Templates, input examples and ready-made scores to open, play and change. Find it in the TonalScript editor under Menu › Library.</p>
-    <div class="links"><a class="go" href="https://app.tonalscript.com/">Open the editor</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">Lab</span>
-    <h2>Spatial Score</h2>
-    <p>A piece as motion in tonal space. Voices move above a map of notes, colour shows where the harmony stands in the key, and the script follows along as it plays. Type or drop a TonalScript, score or MIDI file to see your own music.</p>
-    <div class="links"><a class="go" href="https://tonal-lab.vercel.app/spatial-score">Open</a></div>
-  </section>
-  <section class="card">
-    <span class="tag">Lab</span>
-    <h2>Tonal Atlas</h2>
-    <p>Music as a universe. Every piece is a star gathered in its key; fly into one and it becomes a solar system around its tonic: each degree a planet with its astronomical symbol, the leading tone Halley&#8217;s comet ☄, Saturn&#8217;s ring brightening on the dominant. Watch it in 2D or 3D; in 3D the planets rise and sink with the octave. A small light score, like a radar, shows the whole piece and lights up what is playing. Learn the seventh-chord space in four steps.</p>
-    <div class="links"><a class="go" href="https://tonal-lab.vercel.app/tonal-atlas">Open</a></div>
-  </section>
-</div>
+<section class="group">
+  <div class="group-head"><h2>TonalScript</h2><a href="https://tonalscript.com">tonalscript.com ›</a></div>
+  <p class="group-lead">The text language for music, and the open tools around it.</p>
+  <div class="grid">
+      <section class="card">
+        <span class="tag">MIT</span>
+        <h3>Tonal Pad</h3>
+        <p>Your computer keyboard as a MIDI instrument. Play scale degrees and chords by function (T, S, D, Tp, DD) with live Roman numerals, record the steps and save a MIDI file.</p>
+        <div class="links"><a class="go" href="tonal-pad/">Open</a><a href="https://github.com/tonalhub/tonal-pad">Source</a></div>
+      </section>
+      <section class="card">
+        <span class="tag">CC BY 4.0</span>
+        <h3>Grammar</h3>
+        <p>The complete language: notes, rhythm, chords and functions, staves, lyrics, form, drums and guitar TAB.</p>
+        <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md">Read</a><a href="https://github.com/tonalhub/tonalscript">Repository</a></div>
+      </section>
+      <section class="card">
+        <span class="tag">MIT</span>
+        <h3>AI prompt</h3>
+        <p>A prompt that teaches ChatGPT, Claude, Gemini and other assistants to write TonalScript.</p>
+        <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md">Read</a></div>
+      </section>
+  </div>
+</section>
+<section class="group">
+  <div class="group-head"><h2>Tonal Academy</h2><a href="https://academy.tonalscript.com/">academy.tonalscript.com ›</a></div>
+  <p class="group-lead">Learning with TonalScript: lessons, a library of scores and the lab.</p>
+  <div class="grid">
+      <section class="card">
+        <span class="tag">Coming soon</span>
+        <h3>Lessons</h3>
+        <p>Learn TonalScript and harmony by changing real scores, with exercises checked by the same engine that plays them.</p>
+        <div class="links"><a class="go" href="https://academy.tonalscript.com/">Visit</a></div>
+      </section>
+      <section class="card">
+        <span class="tag">In the editor</span>
+        <h3>Tonal Library</h3>
+        <p>Templates, input examples and ready-made scores to open, play and change. Find it in the TonalScript editor under Menu › Library.</p>
+        <div class="links"><a class="go" href="https://app.tonalscript.com/">Open the editor</a></div>
+      </section>
+  </div>
+  <div class="sub-head"><h3>Tonal Lab</h3><a href="https://tonal-lab.vercel.app/">tonal-lab.vercel.app ›</a></div>
+  <p class="group-lead">Experiments in seeing music as space. Work in progress.</p>
+  <div class="grid">
+      <section class="card">
+        <span class="tag">Lab</span>
+        <h3>Spatial Score</h3>
+        <p>A piece as motion in tonal space. Voices move above a map of notes, colour shows where the harmony stands in the key, and the script follows along as it plays. Type or drop a TonalScript, score or MIDI file to see your own music.</p>
+        <div class="links"><a class="go" href="https://tonal-lab.vercel.app/spatial-score">Open</a></div>
+      </section>
+      <section class="card">
+        <span class="tag">Lab</span>
+        <h3>Tonal Atlas</h3>
+        <p>Music as a universe. Every piece is a star gathered in its key; fly into one and it becomes a solar system around its tonic: each degree a planet with its astronomical symbol, the leading tone Halley&#8217;s comet ☄, Saturn&#8217;s ring brightening on the dominant. Watch it in 2D or 3D; in 3D the planets rise and sink with the octave. A small light score, like a radar, shows the whole piece and lights up what is playing. Learn the seventh-chord space in four steps.</p>
+        <div class="links"><a class="go" href="https://tonal-lab.vercel.app/tonal-atlas">Open</a></div>
+      </section>
+  </div>
+</section>
 </main>
-<footer>Lab pages are experiments in progress and carry no open license yet. Tonal Academy, the Library and the TonalScript editor are not open-licensed. "TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos. Write and play music in the <a href="https://app.tonalscript.com">TonalScript editor</a>.</footer>
+<footer>Tonal Academy (lessons, Tonal Library and Tonal Lab) and the TonalScript editor are not open-licensed. "TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos. Write and play music in the <a href="https://app.tonalscript.com">TonalScript editor</a>.</footer>
 </body>
 </html>
