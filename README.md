@@ -18,7 +18,10 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 - [Lessons](https://academy.tonalscript.com/) — coming soon.
 - Tonal Library — templates, examples and scores, in the [TonalScript editor](https://app.tonalscript.com) under
   Menu › Library.
-- Tonal Lab — [Spatial Score](https://tonal-lab.vercel.app/spatial-score) and
-  [Tonal Atlas](https://tonal-lab.vercel.app/tonal-atlas), experiments in progress.
 
-Tonal Academy (lessons, Tonal Library and Tonal Lab) and the TonalScript editor are not open-licensed.
+## Tonal Lab
+
+- [Spatial Score](https://tonal-lab.vercel.app/spatial-score) and [Tonal Atlas](https://tonal-lab.vercel.app/tonal-atlas) —
+  experiments in seeing music as space, free to open.
+
+Tonal Academy, Tonal Library, Tonal Lab and the TonalScript editor are not open-licensed.
