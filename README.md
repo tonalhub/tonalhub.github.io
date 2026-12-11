@@ -15,7 +15,7 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 
 ## TonalAcademy
 
-- [Lessons](https://academy.tonalscript.com/) — lessons, chord reading and score puzzles, free.
+- [Lessons](https://academy.tonalscript.com/) — coming soon.
 - TonalLibrary — templates, examples and scores, in the [TonalScript editor](https://app.tonalscript.com) under
   Menu › Library.
 
