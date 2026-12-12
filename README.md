@@ -16,13 +16,12 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 ## TonalAcademy
 
 - [Lessons](https://academy.tonalscript.com/) — lessons, chord reading and score puzzles, free.
-- TonalLibrary — templates, examples and scores, in the [TonalScript editor](https://app.tonalscript.com) under
-  Menu › Library.
+- [TonalAtlas](https://academy.tonalscript.com/#library) — the Academy library of scores, lessons and practice materials.
 
 ## TonalLab
 
-- [Spatial Score](https://lab.tonalscript.com/spatial-score), [TonalAtlas](https://lab.tonalscript.com/tonal-atlas) and
+- [Spatial Score](https://lab.tonalscript.com/spatial-score), [Tonal map experiment](https://lab.tonalscript.com/tonal-atlas) and
   [TonalCrystal](https://lab.tonalscript.com/tonal-crystal) —
   experiments in seeing music as space, free to open.
 
-TonalAcademy, TonalLibrary, TonalLab and the TonalScript editor are not open-licensed.
+TonalAcademy, TonalAtlas, TonalLab and the TonalScript editor are not open-licensed.
