@@ -44,38 +44,55 @@ const copy = {
     labNotice: 'Die Sprache der Experimente kann von der Hub-Sprache abweichen.',
   },
   ko: {
-    description: 'TonalScript의 공개 도구와 문서, TonalAcademy, TonalLibrary, TonalLab을 한곳에서 만나보세요.',
+    title: '토날 허브 — 음악, 언어, 사람',
+    hubName: '토날 허브',
+    slogan: '음악, 언어, 사람',
+    description: '토날스크립트로 음악을 쓰고, 토날 아카데미에서 배우고, 토날 랩에서 소리를 새로운 방식으로 만나 보세요.',
     language: '언어',
-    leadBefore: '음악을 글로 쓰는 언어 ',
-    leadAfter: '의 공개 도구와 문서입니다. 각 항목의 라이선스에 따라 사용하고 살펴보거나 새로운 작업에 활용할 수 있습니다.',
+    leadBefore: '음악을 글로 쓰는 ',
+    leadAfter: '의 도구와 문서를 모았습니다. 자료마다 붙은 이용 조건을 확인하고, 배우거나 새 작업에 활용해 보세요.',
+    scriptName: '토날스크립트',
+    padName: '토날패드',
+    academyName: '토날 아카데미',
+    libraryName: '토날 라이브러리',
+    labName: '토날 랩',
+    spatialName: '공간 악보',
+    atlasName: '토날 아틀라스',
+    crystalName: '토날 크리스털',
+    scriptLink: '홈페이지 ›',
+    academyLink: '아카데미로 이동 ›',
+    labLink: '실험실로 이동 ›',
+    labTag: '실험',
+    mit: '엠아이티 라이선스',
+    cc: '저작자 표시 4.0',
     script: '음악을 글로 쓰는 언어와 함께 쓰는 공개 도구입니다.',
-    pad: '컴퓨터 키보드를 MIDI 악기처럼 사용합니다. 음계의 음과 화성 기능(T, S, D, Tp, DD)을 연주하며 로마 숫자 표기를 확인하고, 입력을 기록해 MIDI로 저장할 수 있습니다.',
+    pad: '컴퓨터 키보드를 미디 악기처럼 써 보세요. 음과 화음을 연주하면 화성 기능을 로마 숫자로 보여 줍니다. 연주를 기록해 미디 파일로 저장할 수도 있습니다.',
     open: '열기',
     source: '소스 코드',
     grammar: '문법',
-    grammarBody: '음표와 리듬, 화음과 화성 기능, 보표, 가사, 곡의 구조, 드럼, 기타 TAB의 전체 문법입니다.',
+    grammarBody: '음표와 리듬부터 화음과 화성 기능, 보표, 가사, 곡의 짜임, 드럼, 기타 타브 악보까지 살펴보세요.',
     read: '읽기',
-    repository: '저장소',
-    prompt: 'AI 프롬포트',
-    promptBody: 'ChatGPT, Claude, Gemini 등 AI가 TonalScript로 악보를 작성할 수 있도록 안내하는 프롬포트입니다.',
-    academy: '레슨과 악보 자료실에서 TonalScript를 배웁니다.',
+    repository: '문서 저장소',
+    prompt: '인공지능 프롬포트',
+    promptBody: '인공지능 도우미가 토날스크립트 문법에 맞춰 악보를 쓰도록 돕는 안내문입니다.',
+    academy: '실제 악보를 읽고 바꾸며 토날스크립트와 화성을 배워 보세요.',
     free: '무료',
     lessons: '레슨',
-    lessonsBody: '실제 악보를 바꿔 보며 TonalScript와 화성을 배웁니다. 레슨, 코드 읽기, 악보 퍼즐은 같은 엔진으로 입력을 확인하고 재생합니다.',
-    lessonOne: '첫 레슨 시작',
-    inEditor: '편집기에서 사용',
-    library: '템플릿, 입력 예제, 완성 악보를 열어 재생하고 편집할 수 있습니다. TonalScript 편집기의 메뉴 → 악보 자료실에서 열 수 있습니다.',
+    lessonsBody: '악보를 직접 고치며 음표와 화음을 익힙니다. 코드 읽기와 악보 퍼즐에도 같은 연주 엔진을 써서 입력한 대로 들을 수 있습니다.',
+    lessonOne: '첫 레슨 시작하기',
+    inEditor: '편집기에서 이용',
+    library: '악보 틀, 입력 예제, 완성 악보를 열어 듣고 고쳐 보세요. 편집기의 메뉴에서 악보 자료실을 열면 됩니다.',
     editor: '편집기 열기',
-    lab: '음악을 공간으로 표현하는 실험입니다. 무료로 열 수 있으며 개발 중입니다. 현재 공개 라이선스는 없습니다.',
-    spatial: '곡이 조성 공간에서 움직이는 모습을 보여줍니다. 성부는 음의 지도 위에서 움직이고, 색은 조성 안에서 화음의 위치를 나타내며, 스크립트는 재생 위치를 따라갑니다. TonalScript를 입력하거나 악보·MIDI 파일을 끌어다 놓아 내 음악을 볼 수 있습니다.',
-    atlas: '음악을 우주처럼 탐색합니다. 각 곡은 조성별로 모인 별이며, 가까이 다가가면 으뜸음 주위를 도는 행성계가 됩니다. 각 음계 차수를 행성으로 표현하고 으뜸음과의 반음 거리에 따라 궤도를 정합니다. 이끎음은 핼리 혜성 ☄으로 나타나고 딸림화음에서는 토성의 고리가 밝아집니다. 3D에서는 옥타브에 따라 행성의 높이가 달라집니다. 작은 발광 악보가 곡 전체와 현재 재생 위치를 보여줍니다.',
-    crystal: 'TonalPad로 3차원 Tonnetz를 탐색합니다. 키보드나 화면 패드로 화음을 연주하면 화면이 끝없이 이어진 결정 속을 이동하고, 화음은 빛의 형태로 남습니다. 유지되는 음은 원으로, 움직이는 성부는 화살표로 표시하며, 옥타브에 따라 화음의 높이가 달라집니다. Chrome 또는 Edge에서는 MIDI 키보드를 연결할 수 있습니다. 아르페지에이터, 옥타브, 음계, 화음 색상도 사용할 수 있습니다.',
-    footerBefore: 'TonalAcademy, TonalLibrary, TonalLab과 TonalScript 편집기에는 공개 라이선스가 적용되지 않습니다. TonalScript와 TonalPad는 프로젝트 이름이며 라이선스는 이 이름과 로고에 적용되지 않습니다. 음악을 쓰고 연주하려면 ',
-    footerLink: 'TonalScript 편집기',
-    footerAfter: '를 여십시오.',
-    english: '영어 문서',
-    academyNotice: 'Academy의 일부 콘텐츠는 영어로 표시됩니다.',
-    labNotice: '실험별로 제공되는 화면 언어가 다를 수 있습니다.',
+    lab: '음악을 공간으로 옮겨 보는 실험입니다. 누구나 무료로 열어 볼 수 있으며, 아직 개발 중입니다.',
+    spatial: '성부가 음의 지도 위를 움직이고, 색은 화음이 조성 안에서 어디쯤 있는지 보여 줍니다. 재생하면 스크립트도 함께 따라갑니다. 스크립트를 직접 쓰거나 악보·미디 파일을 끌어다 놓아 내 곡을 공간에서 살펴보세요.',
+    atlas: '곡마다 조성별로 모인 별이 하나씩 있습니다. 별에 다가가면 으뜸음이 태양이 되고, 음계의 음들이 그 주위를 돕니다. 이끎음은 핼리 혜성, 딸림음은 고리가 빛나는 토성으로 나타납니다. 입체 보기에서는 옥타브에 따라 행성의 높이가 달라지고, 작은 빛 악보가 재생 위치를 보여 줍니다.',
+    crystal: '토날패드로 입체 음 관계 지도를 탐색해 보세요. 건반이나 화면 패드로 화음을 연주하면 화음 모양이 빛으로 남습니다. 그대로 울리는 음에는 원이 생기고, 움직이는 성부는 화살표로 이어집니다. 크롬이나 엣지에서 미디 키보드를 연결할 수 있습니다.',
+    footerBefore: '토날 아카데미, 토날 라이브러리, 토날 랩과 편집기는 공개 라이선스 대상에 포함되지 않습니다. 토날스크립트와 토날패드의 이름 및 로고에도 도구·문서의 라이선스가 적용되지 않습니다. 음악을 쓰고 연주하려면 ',
+    footerLink: '토날스크립트 편집기',
+    footerAfter: '를 열어 보세요.',
+    english: '전문은 영어로 제공',
+    academyNotice: '일부 학습 자료에는 영어 원문이 함께 나옵니다.',
+    labNotice: '실험에 따라 일부 분석 결과는 영어로 표시됩니다.',
   },
 };
 document.documentElement.lang = language;
@@ -84,6 +101,14 @@ const current = document.querySelector('[data-language="' + language + '"]');
 current.setAttribute('aria-current', 'page');
 const localized = copy[language];
 if (localized) {
+  if (localized.title) document.title = localized.title;
+  if (language === 'ko') {
+    for (const [code, label] of [['en', '영어'], ['de', '독일어']]) {
+      const link = document.querySelector('[data-language="' + code + '"]');
+      link.textContent = label;
+      link.lang = 'ko';
+    }
+  }
   document.querySelector('meta[name="description"]').content = localized.description;
   document.querySelector('.languages').setAttribute('aria-label', localized.language);
   for (const element of document.querySelectorAll('[data-copy]')) {
