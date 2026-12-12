@@ -21,8 +21,8 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 
 ## TonalLab
 
-- [Spatial Score](https://tonal-lab.vercel.app/spatial-score), [TonalAtlas](https://tonal-lab.vercel.app/tonal-atlas) and
-  [TonalCrystal](https://tonal-lab.vercel.app/tonal-crystal) —
+- [Spatial Score](https://lab.tonalscript.com/spatial-score), [TonalAtlas](https://lab.tonalscript.com/tonal-atlas) and
+  [TonalCrystal](https://lab.tonalscript.com/tonal-crystal) —
   experiments in seeing music as space, free to open.
 
 TonalAcademy, TonalLibrary, TonalLab and the TonalScript editor are not open-licensed.
