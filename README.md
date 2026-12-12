@@ -12,6 +12,8 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 - [Grammar](https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md) — the complete language. CC BY 4.0.
 - [AI prompt](https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md) — teaches AI assistants to write
   TonalScript. MIT.
+- [Open library](https://github.com/tonalhub/tonalscript/tree/main/library) — harmony models, chord progressions,
+  keyboard, guitar and drum patterns and public-domain songs in TonalScript. CC BY 4.0.
 
 ## TonalAcademy
 
