@@ -17,9 +17,9 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 ## TonalAcademy
 
 - [TonalAcademy](https://academy.tonalscript.com/) — lessons, chord reading and score puzzles, free.
-- [TonalLibrary](https://tonalhub.github.io/library/) — TonalScript files for harmony, accompaniment, drums and songs:
-  copy a script, open it in the editor, practise it in TonalCrystal or save it to My Atlas.
-  The files are in [tonalscript/library](https://github.com/tonalhub/tonalscript/tree/main/library). CC BY 4.0.
+- [TonalLibrary](https://library.tonalscript.com/) — every TonalScript piece as a card, arranged by key, title,
+  composer, year, form, instrument, meter or level: hear it, read the score, open it in TonalScript.
+  The open files are in [tonalscript/library](https://github.com/tonalhub/tonalscript/tree/main/library). CC BY 4.0.
 
 ## TonalLab
 
@@ -29,6 +29,6 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
   (also in a [crystal theme](https://lab.tonalscript.com/spatial-score?theme=crystal)).
 - [TonalCrystal](https://lab.tonalscript.com/tonal-crystal) — sail the Tonnetz in three dimensions with TonalPad.
 
-TonalAcademy, TonalAtlas, TonalLab and the TonalScript editor are not open-licensed.
+TonalAcademy, TonalLibrary, TonalAtlas, TonalLab and the TonalScript editor are not open-licensed.
 
-`library/index.json` is built from the open library with `node library/build.mjs <tonalscript checkout>`.
+`library/` forwards the earlier TonalLibrary address to library.tonalscript.com.
