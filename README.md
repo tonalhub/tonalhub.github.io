@@ -18,7 +18,7 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 ## TonalAcademy
 
 - [Lessons](https://academy.tonalscript.com/) — lessons, chord reading and score puzzles, free.
-- [TonalAtlas](https://lab.tonalscript.com/tonal-atlas) — the score library as a map of keys; play along on TonalPad
+- [TonalAtlas](https://lab.tonalscript.com/tonal-atlas) — the score library as a map of keys; play along on TonalPad; save the songs you learn in TonalAcademy to My Atlas
   while a piece plays. Also in the [Academy library](https://academy.tonalscript.com/#library).
 
 ## TonalLab
