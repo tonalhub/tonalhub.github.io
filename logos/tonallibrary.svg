@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TonalLibrary">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27c6ff"/><stop offset="1" stop-color="#0036f0"/></linearGradient></defs>
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64"><stop offset="0" stop-color="#27c6ff"/><stop offset="1" stop-color="#0036f0"/></linearGradient></defs>
   <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(-23.81 -7.24) scale(1.15)" stroke-width="3.130"><path d="M43.4 33.8C41 31.9 38.2 31.4 35.6 31.7V45.6C38.2 45.3 41 45.8 43.4 47.6C45.8 45.8 48.6 45.3 51.2 45.6V31.7C48.6 31.4 45.8 31.9 43.4 33.8V47.6"/></g>
-    <path d="M35.07 29.22V15.9l12.2 6.9" stroke-width="3.6"/>
+  <g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-33.71 -18.71) scale(1.410)" stroke-width="2.553"><path d="M43.4 33.8C41 31.9 38.2 31.4 35.6 31.7V45.6C38.2 45.3 41 45.8 43.4 47.6C45.8 45.8 48.6 45.3 51.2 45.6V31.7C48.6 31.4 45.8 31.9 43.4 33.8V47.6"/></g>
+    <path d="M38.50 26.00V15.58l9 5.1"/>
   </g>
 </svg>
