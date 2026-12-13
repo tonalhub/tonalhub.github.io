@@ -16,7 +16,7 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 
 ## TonalAcademy
 
-- [TonalAcademy](https://academy.tonalscript.com/) — lessons, chord reading and score puzzles, free.
+- [TonalAcademy](https://academy.tonalscript.com/) — practice cards: read a score, write it yourself, hear it and keep it. Free.
 - [TonalLibrary](https://library.tonalscript.com/) — every TonalScript piece as a card, arranged by key, title,
   composer, year, form, instrument, meter or level: hear it, read the score, open it in TonalScript.
   The open files are in [tonalscript/library](https://github.com/tonalhub/tonalscript/tree/main/library). CC BY 4.0.
