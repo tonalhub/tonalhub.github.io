@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TonalHub — Music, Language, Human</title>
 <meta name="description" content="Open tools and documents from the TonalScript project: the editor, TonalPad, an AI prompt, the grammar, TonalAcademy with TonalLibrary, and TonalLab with TonalAtlas, Spatial Score and TonalCrystal.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23f5f6f8%22/%3E%3Crect x=%226%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3Crect x=%2217%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%226%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%2217%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3C/svg%3E">
+<link rel="icon" href="logos/tonalhub.svg" type="image/svg+xml">
 <style>
 :root{color-scheme:light dark;--bg:#f5f6f8;--card:#fff;--line:#dce3ed;--fg:#20252d;--dim:#62728a;--accent:#2867ca;--accent-hover:#1f58b0;--tag:#174b9b;--tag-bg:#e6efff;--off:#cdd3dd}
 @media (prefers-color-scheme:dark){:root{--bg:#171717;--card:#202020;--line:#363636;--fg:#f1f1f1;--dim:#ababab;--accent:#2867ca;--accent-hover:#3a7be0;--tag:#a9c6f5;--tag-bg:#1d2a40;--off:#464646}}
@@ -13,9 +13,7 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:56rem;margin:0 auto;padding:3.5rem 1.25rem 2rem}
 h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.05;margin:0 0 .6rem;letter-spacing:-.02em}
-h1 .mark{display:inline-grid;grid-template-columns:1fr 1fr;gap:.12em;width:.8em;height:.8em;margin-right:.3em;vertical-align:-.02em}
-h1 .mark i{border-radius:.1em;background:var(--off)}
-h1 .mark i:nth-child(1),h1 .mark i:nth-child(4){background:var(--accent)}
+h1 .mark{width:.9em;height:.9em;margin-right:.3em;vertical-align:-.08em}
 .slogan{font-size:clamp(1.15rem,3.2vw,1.5rem);font-weight:600;color:var(--accent);margin:0 0 .9rem;letter-spacing:.01em}
 @media (prefers-color-scheme:dark){.slogan{color:#7fa8ec}}
 .lead{color:var(--dim);font-size:1.1rem;max-width:40rem;margin:0 0 2.5rem}
@@ -60,7 +58,7 @@ footer a{color:var(--fg)}
   <a href="?lang=de" lang="de" hreflang="de" data-language="de">Deutsch</a>
   <a href="?lang=ko" lang="ko" hreflang="ko" data-language="ko">한국어</a>
 </nav>
-<h1><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-copy="hubName">TonalHub</span></h1>
+<h1><img class="mark" src="logos/tonalhub.svg" alt=""><span data-copy="hubName">TonalHub</span></h1>
 <p class="slogan" data-copy="slogan">Music, Language, Human</p>
 <p class="lead"><span data-copy="leadBefore">Open tools and documents from </span><a data-destination="homepage" href="https://tonalscript.com" data-copy="scriptName">TonalScript</a><span data-copy="leadAfter">, the text language for music. Use them, study them and build on them under the license each one carries.</span></p>
 <section class="group">
