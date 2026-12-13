@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TonalLibrary">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22a6ff"/>
+      <stop offset="1" stop-color="#0a44f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14.5" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- a note: open head, stem and flag -->
+    <g stroke-width="3.6">
+      <circle cx="16.8" cy="40.6" r="5.6"/>
+      <path d="M24.8 40.6V15.6L37.2 22.8"/>
+    </g>
+    <!-- an open book: two pages and the spine -->
+    <g stroke-width="2.1">
+      <path d="M43 33.6C39.8 31.7 35.6 31.3 32.2 32.4V46.4C35.6 45.6 39.8 45.9 43 47.8C46.2 45.9 50.4 45.6 53.8 46.4V32.4C50.4 31.3 46.2 31.7 43 33.6Z"/>
+      <path d="M43 33.6V47.8"/>
+    </g>
+  </g>
+</svg>
