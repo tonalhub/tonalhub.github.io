@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TonalLibrary — TonalHub</title>
+<meta name="description" content="TonalLibrary: TonalScript files for harmony, accompaniment, drums and songs. Copy a script, open it in the editor or play it in TonalLab.">
+<link rel="icon" href="../logos/tonalacademy.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:#f5f6f8;--card:#fff;--line:#dce3ed;--fg:#20252d;--dim:#62728a;--accent:#2867ca;--accent-hover:#1f58b0;--tag:#174b9b;--tag-bg:#e6efff;--code:#f0f3f8}
+@media (prefers-color-scheme:dark){:root{--bg:#171717;--card:#202020;--line:#363636;--fg:#f1f1f1;--dim:#ababab;--accent:#2867ca;--accent-hover:#3a7be0;--tag:#a9c6f5;--tag-bg:#1d2a40;--code:#181818}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:60rem;margin:0 auto;padding:2rem 1.25rem 2rem}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;margin-bottom:1.5rem}
+.top .back{color:var(--dim);text-decoration:none;font-size:.95rem}
+.top .back:hover{color:var(--fg)}
+.languages{display:flex;gap:1rem}
+.languages a{color:var(--dim);text-underline-offset:.2em}
+.languages a[aria-current]{color:var(--fg);font-weight:700}
+h1{display:flex;align-items:center;gap:.6rem;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:0 0 .5rem;letter-spacing:-.02em}
+h1 img{width:2.4rem;height:2.4rem}
+.lead{color:var(--dim);max-width:44rem;margin:0 0 1.5rem}
+.controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.controls input{flex:1 1 14rem;min-width:0;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.5rem .75rem}
+.controls input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips button{font:inherit;font-size:.9rem;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:.25rem .75rem;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.count{color:var(--dim);font-size:.9rem;margin:.25rem 0 .75rem}
+.list{display:grid;gap:.5rem;padding:0;margin:0;list-style:none}
+.list a{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:.7rem 1rem;color:var(--fg);text-decoration:none}
+.list a:hover,.list a:focus-visible{border-color:var(--accent);outline:none}
+.list b{font-weight:600}
+.list .meta{color:var(--dim);font-size:.85rem;white-space:nowrap}
+.list .about{grid-column:1/-1;color:var(--dim);font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;color:var(--tag);background:var(--tag-bg);border-radius:99px;padding:.05rem .55rem}
+article{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
+article h2{margin:.4rem 0 .2rem;font-size:1.6rem;line-height:1.2}
+article .byline{color:var(--dim);margin:0 0 .6rem}
+article .about{max-width:44rem}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.actions a,.actions button{font:inherit;font-size:.95rem;color:var(--fg);background:none;text-decoration:none;border:1px solid var(--line);border-radius:.6rem;padding:.4rem .75rem;cursor:pointer}
+.actions .go{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.actions a:hover,.actions button:hover{border-color:var(--accent)}
+.actions .go:hover{background:var(--accent-hover)}
+.actions .label{width:100%;color:var(--dim);font-size:.85rem;margin:.25rem 0 -.2rem}
+pre{background:var(--code);border:1px solid var(--line);border-radius:.6rem;padding:1rem;overflow:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;tab-size:4;max-height:70vh}
+.status{min-height:1.4em;color:var(--dim);font-size:.9rem}
+footer{max-width:60rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line)}
+footer a{color:var(--fg)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="back" href="../" data-copy="back">‹ TonalHub</a>
+  <nav class="languages" aria-label="Language">
+    <a href="?lang=en" data-language="en" lang="en">English</a>
+    <a href="?lang=de" data-language="de" lang="de">Deutsch</a>
+    <a href="?lang=ko" data-language="ko" lang="ko">한국어</a>
+  </nav>
+</div>
+<h1><img src="../logos/tonalacademy.svg" alt=""><span>TonalLibrary</span></h1>
+<p class="lead" data-copy="lead">TonalScript files for harmony, accompaniment, drums and songs. Every file is plain text: copy it into the TonalScript editor, or open it in TonalLab to see and play it.</p>
+
+<section id="browse">
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search titles, chords, units" data-copy-placeholder="search" aria-label="Search">
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="list" id="list"></ul>
+</section>
+
+<section id="detail" hidden>
+  <p><a href="#" id="close" data-copy="all">‹ All files</a></p>
+  <article>
+    <span class="tag" id="d-tag"></span>
+    <h2 id="d-title"></h2>
+    <p class="byline" id="d-byline"></p>
+    <p class="about" id="d-about"></p>
+    <div class="actions">
+      <button type="button" class="go" id="copy" data-copy="copy">Copy script</button>
+      <a id="editor" target="_blank" rel="noopener" data-copy="editor">Open in the editor</a>
+      <span class="label" data-copy="labLabel">In TonalLab</span>
+      <a id="atlas" target="_blank" rel="noopener" data-copy="atlas">Save to My Atlas</a>
+      <a id="spatial" target="_blank" rel="noopener" data-copy="spatial">Spatial Score</a>
+      <a id="crystal" target="_blank" rel="noopener" data-copy="crystal">Practise in TonalCrystal</a>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <pre id="d-text" tabindex="0"></pre>
+  </article>
+</section>
+</main>
+<footer data-copy="footer">The files come from the TonalScript open library (CC BY 4.0); public-domain melodies stay in the public domain. They are drafts and have not been proofread against printed editions.</footer>
+
+<script type="module">
+const languages = ['en', 'de', 'ko'];
+const asked = new URLSearchParams(location.search).get('lang');
+let saved; try { saved = localStorage.getItem('tonalhub-language'); } catch {}
+const browser = navigator.languages?.map(t => t.split('-')[0]).find(t => languages.includes(t));
+const lang = languages.includes(asked) ? asked : languages.includes(saved) ? saved : browser ?? 'en';
+if (languages.includes(asked)) { try { localStorage.setItem('tonalhub-language', asked); } catch {} }
+
+const copy = {
+  en: {
+    folders: { all: 'All', academy: 'TonalAcademy', songs: 'Songs', harmony: 'Four-part harmony', progressions: 'Progressions', keyboard: 'Keyboard', guitar: 'Guitar', drums: 'Drums' },
+    files: n => n === 1 ? '1 file' : n + ' files', level: n => 'Level ' + n, copied: 'Copied. Paste it into the TonalScript editor or any text field.', copyFailed: 'Copy failed: select the text below and copy it.', soon: 'Coming soon', loadFailed: 'The library could not be loaded. Reload the page.'
+  },
+  de: {
+    back: '‹ TonalHub', lead: 'TonalScript-Dateien für Harmonik, Begleitung, Schlagzeug und Lieder. Jede Datei ist reiner Text: Kopiere sie in den TonalScript-Editor oder öffne sie im TonalLab, um sie zu sehen und zu spielen.',
+    search: 'Titel, Akkorde, Einheiten suchen', all: '‹ Alle Dateien', copy: 'Skript kopieren', editor: 'Im Editor öffnen', labLabel: 'Im TonalLab', atlas: 'In My Atlas speichern', spatial: 'Spatial Score', crystal: 'In TonalCrystal üben',
+    footer: 'Die Dateien stammen aus der offenen TonalScript-Bibliothek (CC BY 4.0); gemeinfreie Melodien bleiben gemeinfrei. Es sind Entwürfe, noch nicht mit gedruckten Ausgaben verglichen.',
+    folders: { all: 'Alle', academy: 'TonalAcademy', songs: 'Lieder', harmony: 'Vierstimmiger Satz', progressions: 'Akkordfolgen', keyboard: 'Klavier', guitar: 'Gitarre', drums: 'Schlagzeug' },
+    files: n => n === 1 ? '1 Datei' : n + ' Dateien', level: n => 'Stufe ' + n, copied: 'Kopiert. Füge es in den TonalScript-Editor oder ein beliebiges Textfeld ein.', copyFailed: 'Kopieren fehlgeschlagen: Markiere den Text unten und kopiere ihn.', soon: 'Bald verfügbar', loadFailed: 'Die Bibliothek konnte nicht geladen werden. Lade die Seite neu.'
+  },
+  ko: {
+    back: '‹ 토널허브', lead: '화성, 반주, 드럼, 노래를 담은 TonalScript 파일입니다. 모든 파일은 일반 텍스트입니다. TonalScript 편집기에 복사해 붙여 넣거나, 토널랩에서 열어 보고 연주해 보세요.',
+    search: '제목, 코드, 단원 검색', all: '‹ 전체 파일', copy: '스크립트 복사', editor: '편집기에서 열기', labLabel: '토널랩에서', atlas: 'My Atlas에 저장', spatial: 'Spatial Score', crystal: '토널크리스털에서 연습',
+    footer: '파일은 TonalScript 공개 라이브러리(CC BY 4.0)에서 가져왔습니다. 저작권이 끝난 선율은 계속 퍼블릭 도메인입니다. 아직 초안이며 인쇄된 악보와 대조하지 않았습니다.',
+    folders: { all: '전체', academy: '토널아카데미', songs: '노래', harmony: '4성부 화성', progressions: '코드 진행', keyboard: '건반', guitar: '기타', drums: '드럼' },
+    files: n => '파일 ' + n + '개', level: n => n + '단계', copied: '복사했습니다. TonalScript 편집기나 다른 입력창에 붙여 넣으세요.', copyFailed: '복사하지 못했습니다. 아래 텍스트를 선택해 복사하세요.', soon: '준비 중', loadFailed: '라이브러리를 불러오지 못했습니다. 페이지를 새로 고치세요.'
+  }
+};
+const t = { ...copy.en, ...copy[lang] };
+document.documentElement.lang = lang;
+for (const a of document.querySelectorAll('[data-language]')) if (a.dataset.language === lang) a.setAttribute('aria-current', 'page');
+if (lang !== 'en') {
+  for (const el of document.querySelectorAll('[data-copy]')) if (typeof t[el.dataset.copy] === 'string') el.textContent = t[el.dataset.copy];
+  for (const el of document.querySelectorAll('[data-copy-placeholder]')) el.placeholder = t[el.dataset.copyPlaceholder];
+}
+document.querySelector('.back').href = '../?lang=' + lang;
+
+// Links into the TonalScript editor and TonalLab. The script travels only in the #fragment,
+// which the browser never sends to a server.
+const EDITOR = 'https://app.tonalscript.com/';
+const LAB = 'https://lab.tonalscript.com/';
+const MAX_LINK = 60000;
+const fragment = params => '#' + Object.entries(params).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
+const links = {
+  editor: e => EDITOR + '?lang=' + lang + fragment({ start: e.text }),
+  atlas: e => LAB + 'tonal-atlas?lang=' + lang + fragment({ save: 1, start: e.text, title: e.title, from: 'library', return: returnUrl(e) }),
+  spatial: e => LAB + 'spatial-score?lang=' + lang + fragment({ start: e.text, title: e.title, from: 'library' }),
+  crystal: e => LAB + 'tonal-crystal?lang=' + lang + fragment({ start: e.text, title: e.title, from: 'library', return: returnUrl(e) })
+};
+// Set to false for a destination until TonalLab reads its link.
+const ready = { editor: true, atlas: true, spatial: false, crystal: true };
+const returnUrl = e => location.origin + location.pathname + '?lang=' + lang + '#' + e.id;
+
+const $ = id => document.getElementById(id);
+const order = ['all', 'academy', 'songs', 'harmony', 'progressions', 'keyboard', 'guitar', 'drums'];
+let entries = [], folder = 'all';
+
+function row(e) {
+  const li = document.createElement('li'), a = document.createElement('a');
+  a.href = '#' + e.id;
+  const b = document.createElement('b'); b.textContent = e.title;
+  const meta = document.createElement('span'); meta.className = 'meta';
+  meta.textContent = [t.folders[e.folder], e.level ? t.level(e.level) : '', e.unit].filter(Boolean).join(' · ');
+  const about = document.createElement('span'); about.className = 'about'; about.textContent = e.byline || e.about;
+  a.append(b, meta, about); li.append(a); return li;
+}
+
+function renderList() {
+  const q = $('search').value.trim().toLowerCase();
+  const shown = entries.filter(e => (folder === 'all' || e.folder === folder) &&
+    (!q || (e.title + ' ' + e.byline + ' ' + e.about + ' ' + e.unit + ' ' + e.instrument).toLowerCase().includes(q)));
+  $('list').replaceChildren(...shown.map(row));
+  $('count').textContent = t.files(shown.length);
+  for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.dataset.folder === folder));
+}
+
+function renderChips() {
+  const present = new Set(entries.map(e => e.folder));
+  $('chips').replaceChildren(...order.filter(f => f === 'all' || present.has(f)).map(f => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.folder = f; b.textContent = t.folders[f];
+    b.addEventListener('click', () => { folder = f; renderList(); });
+    return b;
+  }));
+}
+
+function setLink(id, e) {
+  const el = $(id), url = links[id](e);
+  if (!ready[id] || url.length > MAX_LINK) { el.removeAttribute('href'); el.setAttribute('aria-disabled', 'true'); el.title = t.soon; el.hidden = !ready[id]; return; }
+  el.href = url; el.removeAttribute('aria-disabled'); el.title = ''; el.hidden = false;
+}
+
+function show() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const e = entries.find(x => x.id === id);
+  $('browse').hidden = !!e; $('detail').hidden = !e;
+  if (!e) { document.title = 'TonalLibrary — TonalHub'; return; }
+  document.title = e.title + ' — TonalLibrary';
+  $('d-tag').textContent = [t.folders[e.folder], e.level ? t.level(e.level) : '', e.instrument].filter(Boolean).join(' · ');
+  $('d-title').textContent = e.title;
+  $('d-byline').textContent = e.byline; $('d-byline').hidden = !e.byline;
+  $('d-about').textContent = e.about;
+  $('d-text').textContent = e.text;
+  $('status').textContent = '';
+  for (const k of ['editor', 'atlas', 'spatial', 'crystal']) setLink(k, e);
+  $('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(e.text); $('status').textContent = t.copied; }
+    catch { getSelection().selectAllChildren($('d-text')); $('status').textContent = t.copyFailed; }
+  };
+  scrollTo(0, 0);
+}
+
+$('close').addEventListener('click', ev => { ev.preventDefault(); history.pushState(null, '', location.pathname + location.search); show(); });
+$('search').addEventListener('input', renderList);
+addEventListener('hashchange', show);
+
+try {
+  const data = await (await fetch('index.json', { cache: 'no-cache' })).json();
+  entries = data.entries;
+  renderChips(); renderList(); show();
+} catch { $('count').textContent = t.loadFailed; }
+</script>
+</body>
+</html>

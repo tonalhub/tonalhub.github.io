@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TonalHub — Music, Language, Human</title>
-<meta name="description" content="Open tools and documents from the TonalScript project: TonalPad, the TonalScript grammar, an AI prompt and an open library of harmony and accompaniment.">
+<meta name="description" content="Open tools and documents from the TonalScript project: the editor, TonalPad, an AI prompt, the grammar, TonalAcademy with TonalLibrary, and TonalLab with TonalAtlas, Spatial Score and TonalCrystal.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23f5f6f8%22/%3E%3Crect x=%226%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3Crect x=%2217%22 y=%226%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%226%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%23cdd3dd%22/%3E%3Crect x=%2217%22 y=%2217%22 width=%229%22 height=%229%22 rx=%222%22 fill=%22%232867ca%22/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light dark;--bg:#f5f6f8;--card:#fff;--line:#dce3ed;--fg:#20252d;--dim:#62728a;--accent:#2867ca;--accent-hover:#1f58b0;--tag:#174b9b;--tag-bg:#e6efff;--off:#cdd3dd}
@@ -68,16 +68,16 @@ footer a{color:var(--fg)}
   <p class="group-lead" data-copy="script">The text language for music, and the open tools around it.</p>
   <div class="grid">
       <section class="card">
+        <span class="tag" data-copy="free">Free</span>
+        <h3 data-copy="editorName">TonalScript editor</h3>
+        <p data-copy="editorBody">Type music as text and see it as a score as you write. Play it, and export it as MusicXML, MIDI or PDF.</p>
+        <div class="links"><a class="go" data-destination="app" href="https://app.tonalscript.com/" data-copy="open">Open</a></div>
+      </section>
+      <section class="card">
         <span class="tag" data-copy="mit">MIT</span>
         <h3 data-copy="padName">TonalPad</h3>
         <p data-copy="pad">Your computer keyboard as a MIDI instrument. Play scale degrees and chords by function (T, S, D, Tp, DD) with live Roman numerals, record the steps and save a MIDI file.</p>
         <div class="links"><a class="go" data-destination="pad" href="https://tonalhub.github.io/tonal-pad/" data-copy="open">Open</a><a href="https://github.com/tonalhub/tonal-pad" data-copy="source">Source</a></div>
-      </section>
-      <section class="card">
-        <span class="tag" data-copy="cc">CC BY 4.0</span>
-        <h3 data-copy="grammar">Grammar</h3>
-        <p data-copy="grammarBody">The complete language: notes, rhythm, chords and functions, staves, lyrics, form, drums and guitar TAB.</p>
-        <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md" data-copy="read">Read</a><small class="language-note" data-copy="english">In English</small><a href="https://github.com/tonalhub/tonalscript" data-copy="repository">Repository</a></div>
       </section>
       <section class="card">
         <span class="tag" data-copy="mit">MIT</span>
@@ -87,36 +87,42 @@ footer a{color:var(--fg)}
       </section>
       <section class="card">
         <span class="tag" data-copy="cc">CC BY 4.0</span>
-        <h3 data-copy="openLibraryName">Open library</h3>
-        <p data-copy="openLibrary">117 TonalScript files for harmony and accompaniment: four-part models, chord progressions for TonalPad, keyboard and guitar patterns, drum grooves and public-domain songs.</p>
-        <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/tree/main/library" data-copy="browse">Browse</a></div>
+        <h3 data-copy="grammar">Grammar</h3>
+        <p data-copy="grammarBody">The complete language: notes, rhythm, chords and functions, staves, lyrics, form, drums and guitar TAB.</p>
+        <div class="links"><a class="go" href="https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md" data-copy="read">Read</a><small class="language-note" data-copy="english">In English</small><a href="https://github.com/tonalhub/tonalscript" data-copy="repository">Repository</a></div>
       </section>
   </div>
 </section>
 <section class="group">
   <div class="group-head"><h2><img src="logos/tonalacademy.svg" alt=""><span data-copy="academyName">TonalAcademy</span></h2><a data-destination="app" href="https://academy.tonalscript.com/" data-copy="academyLink">academy.tonalscript.com ›</a></div>
-  <p class="group-lead" data-copy="academy">Learn with TonalScript, and explore its scores as a map of keys.</p>
+  <p class="group-lead" data-copy="academy">Learn with TonalScript, and keep what you learn as scripts you can copy and play.</p>
   <div class="grid">
       <section class="card">
         <span class="tag" data-copy="free">Free</span>
-        <h3 data-copy="lessons">Lessons</h3>
+        <h3 data-copy="academyName">TonalAcademy</h3>
         <p data-copy="lessonsBody">Learn TonalScript and harmony by changing real scores: lessons, chord reading and score puzzles, checked by the same engine that plays them.</p>
         <div class="links"><a class="go" data-destination="app" href="https://academy.tonalscript.com/" data-copy="lessonOne">Start Lesson 1</a></div>
         <small class="language-note" data-copy="academyNotice">Some Academy content is shown in English.</small>
       </section>
       <section class="card">
-        <span class="tag" data-copy="libraryTag">Library</span>
-        <h3 data-copy="libraryName">TonalAtlas</h3>
-        <p data-copy="library">The score library as a map of keys. Every piece is a star gathered in its key: open one to hear it, follow its harmony and play along on TonalPad while it plays. Try My Atlas: save the songs you learn in TonalAcademy on this device, then replay them or practise them two bars at a time in TonalCrystal.</p>
-        <div class="links"><a class="go" data-destination="app" href="https://lab.tonalscript.com/tonal-atlas" data-copy="openAtlas">Explore TonalAtlas</a><a data-destination="app" href="https://academy.tonalscript.com/#library" data-copy="academyLibrary">Academy library</a></div>
+        <span class="tag" data-copy="cc">CC BY 4.0</span>
+        <h3 data-copy="tonalLibraryName">TonalLibrary</h3>
+        <p data-copy="tonalLibraryBody">TonalScript files for harmony, accompaniment, drums and songs. Copy any script into the editor, or open it in TonalLab: practise it in TonalCrystal or keep it in TonalAtlas.</p>
+        <div class="links"><a class="go" data-destination="library" href="https://tonalhub.github.io/library/" data-copy="browse">Browse</a><a href="https://github.com/tonalhub/tonalscript/tree/main/library" data-copy="sourceFiles">Source files</a></div>
       </section>
   </div>
 </section>
 <section class="group">
   <div class="group-head"><h2><img src="logos/tonallab.svg" alt=""><span data-copy="labName">TonalLab</span></h2><a data-destination="app" href="https://lab.tonalscript.com/" data-copy="labLink">lab.tonalscript.com ›</a></div>
-  <p class="group-lead" data-copy="lab">Two free tools for seeing and playing music in space. Play along on TonalPad while a piece plays. The apps are not open-licensed.</p>
+  <p class="group-lead" data-copy="lab">Three free tools for seeing and playing music in space. Play along on TonalPad while a piece plays. The apps are not open-licensed.</p>
   <p class="group-lead language-note" data-copy="labNotice">Available languages vary by experiment.</p>
   <div class="grid">
+      <section class="card">
+        <span class="tag" data-copy="labTag">Lab</span>
+        <h3 data-copy="atlasName">TonalAtlas</h3>
+        <p data-copy="library">The score library as a map of keys. Every piece is a star gathered in its key: open one to hear it, follow its harmony and play along on TonalPad while it plays. Try My Atlas: save the songs you learn in TonalAcademy on this device, then replay them or practise them two bars at a time in TonalCrystal.</p>
+        <div class="links"><a class="go" data-destination="app" href="https://lab.tonalscript.com/tonal-atlas" data-copy="open">Open</a></div>
+      </section>
       <section class="card">
         <span class="tag" data-copy="labTag">Lab</span>
         <h3 data-copy="spatialName">Spatial Score</h3>
