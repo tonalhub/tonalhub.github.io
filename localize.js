@@ -15,7 +15,7 @@ const copy = {
     leadBefore: 'Offene Werkzeuge und Dokumente rund um ',
     leadAfter: ', die Textsprache für Musik. Die jeweilige Lizenz regelt die Nutzung und Weiterentwicklung.',
     script: 'Die Textsprache für Musik und ihre offenen Werkzeuge.',
-    pad: 'Nutze deine Computertastatur als MIDI-Instrument. Spiele Tonstufen und Funktionsakkorde (T, S, D, Tp, DD) mit römischen Stufenbezeichnungen in Echtzeit, zeichne die Eingabe auf und exportiere sie als MIDI-Datei.',
+    pad: 'Nutze deine Computertastatur als MIDI-Instrument. Spiele Tonstufen und Funktionsakkorde (T, S, D, Tp, SP) mit römischen Stufenbezeichnungen in Echtzeit, zeichne die Eingabe auf und exportiere sie als MIDI-Datei.',
     open: 'Öffnen',
     source: 'Quellcode',
     grammar: 'Grammatik',
