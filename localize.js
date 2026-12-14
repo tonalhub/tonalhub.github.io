@@ -44,6 +44,8 @@ const copy = {
     labNotice: 'Die Sprache der Experimente kann von der Hub-Sprache abweichen.',
     crystalTheme: 'Kristall-Design',
     browse: 'Durchsuchen',
+    startLink: 'Spiele deinen ersten Akkord mit TonalPad ›',
+    startNote: 'Öffnet sich im Browser. Ohne Anmeldung, ohne Installation.',
   },
   ko: {
     title: '토널허브 — 음악, 언어, 사람',
@@ -97,6 +99,8 @@ const copy = {
     labNotice: '실험에 따라 일부 분석 결과는 영어로 표시됩니다.',
     crystalTheme: '크리스털 테마',
     browse: '둘러보기',
+    startLink: '토널패드로 첫 화음 연주하기 ›',
+    startNote: '브라우저에서 바로 열립니다. 로그인도 설치도 필요 없습니다.',
   },
 };
 document.documentElement.lang = language;
