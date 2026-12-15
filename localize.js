@@ -28,20 +28,17 @@ export const copy = {
   ...eastAsian,
   ...other,
   de: {
-    title: 'TonalHub — Musik, Sprache, Mensch',
-    sloganMark: 'Musik </> Mensch',
-    slogan: 'Musik, Sprache, Mensch',
-    description: 'Offene Werkzeuge und Dokumente rund um TonalScript sowie Links zu TonalAcademy, TonalLibrary und TonalLab.',
+    description: 'Offene Werkzeuge und Dokumente des TonalScript-Projekts: der Editor, TonalPad, ein KI-Prompt, die Grammatik, TonalAcademy mit TonalLibrary sowie TonalLab mit TonalAtlas, Räumlicher Partitur und TonalCrystal.',
     language: 'Sprache',
     leadBefore: 'Offene Werkzeuge und Dokumente rund um ',
-    leadAfter: ', die Textsprache für Musik. Die jeweilige Lizenz regelt die Nutzung und Weiterentwicklung.',
+    leadAfter: ', die Textsprache für Musik. Nutze, studiere und erweitere sie unter der Lizenz, die jeweils angegeben ist.',
     script: 'Die Textsprache für Musik und ihre offenen Werkzeuge.',
     scriptLink: 'TonalScript-Website ›',
     academyLink: 'TonalAcademy-Startseite ›',
     labLink: 'TonalLab-Startseite ›',
     labTag: 'Labor',
     spatialName: 'Räumliche Partitur',
-    pad: 'Nutze deine Computertastatur als MIDI-Instrument. Spiele Tonstufen und Funktionsakkorde (T, S, D, Tp, SP) mit römischen Stufenbezeichnungen in Echtzeit, zeichne die Eingabe auf und exportiere sie als MIDI-Datei.',
+    pad: 'Nutze deine Computertastatur als MIDI-Instrument. Spiele Tonstufen und Akkorde nach Funktion (T, S, D, Tp, SP) mit Live-Anzeige der römischen Stufen, nimm die Schritte auf und speichere sie als MIDI-Datei.',
     open: 'Öffnen',
     source: 'Quellcode',
     grammar: 'Grammatik',
@@ -53,20 +50,20 @@ export const copy = {
     academy: 'Lerne mit TonalScript und bewahre das Gelernte als Skripte auf, die du kopieren und spielen kannst.',
     editorName: 'TonalScript-Editor',
     editorBody: 'Schreibe Musik als Text und sieh sie beim Tippen als Partitur. Spiele sie ab und exportiere sie als MusicXML, MIDI oder PDF.',
-    tonalLibraryBody: 'Lieder und Choräle, Stücke von Bach und Beethoven, Kadenzen, Akkordfolgen, Begleitmuster und Grooves. Sortiere die Sammlung nach Tonart, Titel, Komponist, Jahr, Form oder Instrument. Hör dir die Stücke an, sieh dir die Noten an oder öffne sie in TonalScript.',
+    tonalLibraryBody: 'Jedes TonalScript-Stück als Karte: Lieder und Choräle, Bach und Beethoven, Kadenzen, Akkordfolgen, Begleitmuster und Grooves. Durchsuche die Sammlung nach Titel, Komponist, Tonart, Epoche, Gattung oder Instrument. Hör dir jedes Stück an, lies seine Partitur und öffne es in TonalScript.',
     sourceFiles: 'Quelldateien',
     free: 'Kostenlos',
     lessonsBody: 'Üben mit Partituren: Lies eine Partitur und schreibe sie selbst, hör dir an, was du geschrieben hast, arrangiere es und bewahre es auf. Karten für Notenlesen, Schreiben, Harmonik, Komposition, Improvisation und Gehörbildung.',
     lessonOne: 'Lektion 1 starten',
-    library: 'Die Partiturbibliothek als Karte der Tonarten. Jedes Stück ist ein Stern in seiner Tonart: Öffne eines, hör es dir an, verfolge die Harmonie und spiele beim Abspielen auf TonalPad mit. Probiere My Atlas aus: Speichere die Lieder aus der TonalAcademy auf diesem Gerät, spiele sie wieder ab oder übe sie in TonalCrystal zwei Takte nach dem anderen.',
+    library: 'Die Partiturbibliothek als Karte der Tonarten. Jedes Stück ist ein Stern in seiner Tonart: Öffne eines, hör es dir an, verfolge die Harmonie und spiele beim Abspielen auf TonalPad mit. Probiere My Atlas aus: Speichere die Lieder aus der TonalAcademy auf diesem Gerät, spiele sie wieder ab oder übe sie in TonalCrystal in Abschnitten von je zwei Takten.',
     lab: 'Drei kostenlose Werkzeuge, um Musik im Raum zu sehen und zu spielen. Während ein Stück läuft, spielst du auf TonalPad mit. Die Apps stehen nicht unter einer offenen Lizenz.',
     spatial: 'Ein Musikstück als Bewegung im tonalen Raum. Stimmen bewegen sich über einer Karte der Töne, Farben zeigen die Harmonie innerhalb der Tonart, und das Skript läuft beim Abspielen mit. Schreibe ein Skript oder öffne eine Partitur- oder MIDI-Datei, öffne dann TonalPad und spiele mit.',
-    crystal: 'Erkunde den Tonnetz-Raum in 3D mit TonalPad. Spiele Akkorde auf der Tastatur oder auf den Pads am Bildschirm. Die Ansicht folgt ihnen durch einen endlosen Kristall, in dem jeder Akkord eine Lichtspur hinterlässt. Gemeinsame Töne sind umringt, und Pfeile zeigen die Bewegung jeder Stimme. Die Oktavlage bestimmt die Höhe. In Chrome oder Edge kannst du auch ein MIDI-Keyboard anschließen. Arpeggiator, Oktavwechsel, Tonleitern und Akkordfarben stehen dabei zur Verfügung.',
+    crystal: 'Erkunde den Tonnetz-Raum in 3D mit TonalPad. Spiele Akkorde auf der Tastatur oder auf den Pads am Bildschirm. Die Ansicht folgt ihnen durch einen endlosen Kristall, in dem jeder Akkord eine Lichtspur hinterlässt. Von Akkord zu Akkord werden liegen bleibende Töne eingekreist, und jede Stimme, die sich bewegt, hinterlässt einen beschrifteten Pfeil. Die Oktavlage bestimmt die Höhe. In Chrome oder Edge kannst du auch ein MIDI-Keyboard anschließen. Arpeggiator, Oktavwechsel, Tonleitern und Akkordfarben stehen dabei zur Verfügung.',
     footerBefore: 'TonalAcademy, TonalLibrary, TonalAtlas, TonalLab und der TonalScript-Editor stehen nicht unter einer offenen Lizenz. „TonalScript“ und „TonalPad“ sind Namen des TonalScript-Projekts. Die Lizenzen gelten nicht für diese Namen oder Logos. Musik schreiben und spielen kannst du im ',
     footerLink: 'TonalScript-Editor',
     footerAfter: '.',
     english: 'Auf Englisch',
-    academyNotice: 'Die Inhalte der Academy sind teilweise auf Englisch verfügbar.',
+    academyNotice: 'Manche Inhalte der Academy werden auf Englisch angezeigt.',
     labNotice: 'Die verfügbaren Sprachen unterscheiden sich je nach Experiment.',
     destinationNotice: 'Die verfügbaren Sprachen unterscheiden sich je nach Dienst. Manche Seiten öffnen sich auf Englisch.',
     crystalTheme: 'Kristall-Design',
@@ -142,7 +139,9 @@ if (typeof document !== 'undefined') {
 
   const localized = copy[language];
   if (localized) {
-    document.title = localized.title;
+    // Only Korean translates the slogan and the page title; every other language
+    // keeps the English "Music </> Human" (owner's decision).
+    if (localized.title) document.title = localized.title;
     document.querySelector('meta[name="description"]').content = localized.description;
     document.querySelector('.languages').setAttribute('aria-label', localized.language);
     for (const element of document.querySelectorAll('[data-copy]')) {
