@@ -48,6 +48,7 @@ const copy = {
   ko: {
     title: '토널허브 — 음악, 언어, 사람',
     hubName: '토널허브',
+    sloganMark: '음악 </> 사람',
     slogan: '음악, 언어, 사람',
     description: '토널스크립트로 음악을 쓰고, 토널아카데미에서 배우고, 토널랩에서 소리를 새로운 방식으로 만나 보세요.',
     language: '언어',
