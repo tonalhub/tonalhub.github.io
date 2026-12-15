@@ -50,7 +50,7 @@ export const copy = {
     academy: 'Lerne mit TonalScript und bewahre das Gelernte als Skripte auf, die du kopieren und spielen kannst.',
     editorName: 'TonalScript-Editor',
     editorBody: 'Schreibe Musik als Text und sieh sie beim Tippen als Partitur. Spiele sie ab und exportiere sie als MusicXML, MIDI oder PDF.',
-    tonalLibraryBody: 'Jedes TonalScript-Stück als Karte: Lieder und Choräle, Bach und Beethoven, Kadenzen, Akkordfolgen, Begleitmuster und Grooves. Durchsuche die Sammlung nach Titel, Komponist, Tonart, Epoche, Gattung oder Instrument. Hör dir jedes Stück an, lies seine Partitur und öffne es in TonalScript.',
+    tonalLibraryBody: 'Jedes TonalScript-Stück als Karte: Lieder und Choräle, Bach und Beethoven, Kadenzen, Akkordfolgen, Begleitmuster und Grooves. Durchsuche die Sammlung nach Titel, Komponist, Tonart, Jahr, Form oder Instrument. Hör dir jedes Stück an, lies seine Partitur und öffne es in TonalScript.',
     sourceFiles: 'Quelldateien',
     free: 'Kostenlos',
     lessonsBody: 'Üben mit Partituren: Lies eine Partitur und schreibe sie selbst, hör dir an, was du geschrieben hast, arrangiere es und bewahre es auf. Karten für Notenlesen, Schreiben, Harmonik, Komposition, Improvisation und Gehörbildung.',
