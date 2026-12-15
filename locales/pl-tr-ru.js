@@ -1,6 +1,7 @@
 export default {
   pl: {
     title: 'TonalHub — Muzyka, język, człowiek',
+    sloganMark: 'Muzyka </> Człowiek',
     slogan: 'Muzyka, język, człowiek',
     description: 'Edytor TonalScript, lekcje TonalAcademy, biblioteka nut i narzędzia eksperymentalne TonalLab.',
     language: 'Język',
@@ -45,6 +46,7 @@ export default {
   },
   tr: {
     title: 'TonalHub — Müzik, dil, insan',
+    sloganMark: 'Müzik </> İnsan',
     slogan: 'Müzik, dil, insan',
     description: 'TonalScript düzenleyicisi, TonalAcademy dersleri, nota kütüphanesi ve TonalLab deneyleri.',
     language: 'Dil',
@@ -89,6 +91,7 @@ export default {
   },
   ru: {
     title: 'TonalHub — Музыка, язык, человек',
+    sloganMark: 'Музыка </> Человек',
     slogan: 'Музыка, язык, человек',
     description: 'Редактор TonalScript, уроки TonalAcademy, библиотека нот и эксперименты TonalLab.',
     language: 'Язык',

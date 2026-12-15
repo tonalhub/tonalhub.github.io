@@ -1,6 +1,7 @@
 export default {
   es: {
     title: 'TonalHub — Música, lenguaje, personas',
+    sloganMark: 'Música </> Personas',
     slogan: 'Música, lenguaje, personas',
     description: 'El editor de TonalScript y sus herramientas, las lecciones de TonalAcademy, la biblioteca de partituras y los experimentos de TonalLab.',
     language: 'Idioma',
@@ -45,6 +46,7 @@ export default {
   },
   fr: {
     title: 'TonalHub — Musique, langage, humain',
+    sloganMark: 'Musique </> Humain',
     slogan: 'Musique, langage, humain',
     description: 'Retrouvez l’éditeur TonalScript, les leçons de TonalAcademy, la bibliothèque de partitions et les expériences de TonalLab.',
     language: 'Langue',
@@ -89,6 +91,7 @@ export default {
   },
   pt: {
     title: 'TonalHub — Música, linguagem, pessoas',
+    sloganMark: 'Música </> Pessoas',
     slogan: 'Música, linguagem, pessoas',
     description: 'Editor e ferramentas do TonalScript, aulas da TonalAcademy, biblioteca de partituras e experimentos do TonalLab.',
     language: 'Idioma',
@@ -133,6 +136,7 @@ export default {
   },
   it: {
     title: 'TonalHub — Musica, linguaggio, persone',
+    sloganMark: 'Musica </> Persone',
     slogan: 'Musica, linguaggio, persone',
     description: 'L’editor TonalScript, le lezioni di TonalAcademy, la biblioteca di partiture e gli esperimenti di TonalLab.',
     language: 'Lingua',

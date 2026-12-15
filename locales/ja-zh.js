@@ -1,6 +1,7 @@
 export default {
   ja: {
     title: 'TonalHub — 音楽、言葉、人',
+    sloganMark: '音楽 </> 人',
     slogan: '音楽、言葉、人',
     description: 'TonalScriptエディター、TonalAcademyのレッスン、楽譜ライブラリー、TonalLabの実験ツール。',
     language: '言語',
@@ -45,6 +46,7 @@ export default {
   },
   zh: {
     title: 'TonalHub — 音乐、语言、人',
+    sloganMark: '音乐 </> 人',
     slogan: '音乐、语言、人',
     description: '在这里使用 TonalScript 编辑器、学习 TonalAcademy 课程、查找乐谱，或体验 TonalLab 的实验工具。',
     language: '语言',

@@ -27,6 +27,7 @@ export const copy = {
   ...other,
   de: {
     title: 'TonalHub — Musik, Sprache, Mensch',
+    sloganMark: 'Musik </> Mensch',
     slogan: 'Musik, Sprache, Mensch',
     description: 'Offene Werkzeuge und Dokumente rund um TonalScript sowie Links zu TonalAcademy, TonalLibrary und TonalLab.',
     language: 'Sprache',
@@ -72,6 +73,7 @@ export const copy = {
   ko: {
     title: '토널허브 — 음악, 언어, 사람',
     hubName: '토널허브',
+    sloganMark: '음악 </> 사람',
     slogan: '음악, 언어, 사람',
     description: '토널스크립트 편집기와 도구, 토널아카데미 레슨, 악보 자료실과 토널랩 실험을 한곳에서 만나 보세요.',
     language: '언어',
