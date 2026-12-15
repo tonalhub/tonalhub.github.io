@@ -135,7 +135,20 @@ if (typeof document !== 'undefined') {
 
   document.documentElement.lang = language;
   document.querySelector('[data-language][aria-current]')?.removeAttribute('aria-current');
-  document.querySelector('[data-language="' + language + '"]').setAttribute('aria-current', 'page');
+  const currentLink = document.querySelector('[data-language="' + language + '"]');
+  currentLink.setAttribute('aria-current', 'page');
+  document.querySelector('[data-current-language]').textContent = currentLink.textContent;
+
+  const menu = document.querySelector('.lang-menu');
+  document.addEventListener('click', (event) => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  menu.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
 
   const localized = copy[language];
   if (localized) {
@@ -144,6 +157,7 @@ if (typeof document !== 'undefined') {
     if (localized.title) document.title = localized.title;
     document.querySelector('meta[name="description"]').content = localized.description;
     document.querySelector('.languages').setAttribute('aria-label', localized.language);
+    document.querySelector('.lang-menu summary').title = localized.language;
     for (const element of document.querySelectorAll('[data-copy]')) {
       const value = localized[element.dataset.copy];
       if (value !== undefined) element.textContent = value;
