@@ -4,7 +4,7 @@ import other from './locales/pl-tr-ru.js';
 
 // Published homepage paths. Other services receive the requested language even
 // while they still fall back to another one.
-const homepagePaths = new Set(['ko', 'de', 'es', 'pl']);
+const homepagePaths = new Set(['ko', 'de', 'es', 'ja', 'fr', 'pt', 'it', 'zh', 'pl', 'tr', 'ru']);
 const preferenceKey = 'tonalhub-language';
 // Languages with a published translation of the grammar and the AI prompt.
 const documentLanguages = new Set(['ko', 'de']);
