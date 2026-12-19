@@ -7,7 +7,7 @@ import other from './locales/pl-tr-ru.js';
 const homepagePaths = new Set(['ko', 'de', 'es', 'ja', 'fr', 'pt', 'it', 'zh', 'pl', 'tr', 'ru']);
 const preferenceKey = 'tonalhub-language';
 // Languages with a published translation of the grammar and the AI prompt.
-const documentLanguages = new Set(['ko', 'de']);
+const documentLanguages = new Set(['ko', 'de', 'es', 'ja', 'fr', 'pt', 'it', 'zh', 'pl', 'tr', 'ru']);
 
 export function normalizeLanguage(tag) {
   const language = tag?.toLowerCase().split('-')[0];
@@ -174,6 +174,7 @@ if (typeof document !== 'undefined') {
   if (documentLanguages.has(language)) {
     for (const link of document.querySelectorAll('a[href$="/grammar/GRAMMAR.md"], a[href$="/ai/AI_PROMPT.md"]')) {
       link.href = link.href.replace(/\.md$/, '.' + language + '.md');
+      link.hreflang = language === 'pt' ? 'pt-BR' : language === 'zh' ? 'zh-CN' : language;
       const note = link.parentElement.querySelector('[data-copy="english"]');
       if (note) note.hidden = true;
     }
