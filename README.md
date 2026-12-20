@@ -19,7 +19,8 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 - [TonalAcademy](https://academy.tonalscript.com/) — practice cards: read a score, write it yourself, hear it and keep it. Free.
 - [TonalLibrary](https://library.tonalscript.com/) — every TonalScript piece as a card, arranged by key, title,
   composer, year, form, instrument, meter or level: hear it, read the score, open it in TonalScript.
-  The open files are in [tonalscript/library](https://github.com/tonalhub/tonalscript/tree/main/library). CC BY 4.0.
+- [Open library](https://github.com/tonalhub/tonalscript/tree/main/library) — 117 plain-text files for harmony,
+  accompaniment, guitar, drums and public-domain songs. CC BY 4.0.
 
 ## TonalLab
 
@@ -28,6 +29,7 @@ The front page of [tonalhub.github.io](https://tonalhub.github.io): open tools a
 - [Spatial Score](https://lab.tonalscript.com/spatial-score) — a piece as motion in tonal space
   (also in a [crystal theme](https://lab.tonalscript.com/spatial-score?theme=crystal)).
 - [TonalCrystal](https://lab.tonalscript.com/tonal-crystal) — sail the Tonnetz in three dimensions with TonalPad.
+- [TonalPitch](https://lab.tonalscript.com/tonal-pitch) — sing, and your melody is written as TonalScript while you sing.
 
 TonalAcademy, TonalLibrary, TonalAtlas, TonalLab and the TonalScript editor are not open-licensed.
 
