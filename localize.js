@@ -6,8 +6,6 @@ import other from './locales/pl-tr-ru.js';
 // while they still fall back to another one.
 const homepagePaths = new Set(['ko', 'de', 'es', 'ja', 'fr', 'pt', 'it', 'zh', 'pl', 'tr', 'ru']);
 const preferenceKey = 'tonalhub-language';
-// Languages with a published translation of the grammar and the AI prompt.
-const documentLanguages = new Set(['ko', 'de']);
 
 export function normalizeLanguage(tag) {
   const language = tag?.toLowerCase().split('-')[0];
@@ -63,7 +61,6 @@ export const copy = {
     footerBefore: 'TonalAcademy, TonalLibrary, TonalAtlas, TonalLab und der TonalScript-Editor stehen nicht unter einer offenen Lizenz. „TonalScript“ und „TonalPad“ sind Namen des TonalScript-Projekts. Die Lizenzen gelten nicht für diese Namen oder Logos. Musik schreiben und spielen kannst du im ',
     footerLink: 'TonalScript-Editor',
     footerAfter: '.',
-    english: 'Auf Englisch',
     academyNotice: 'Manche Inhalte der Academy werden auf Englisch angezeigt.',
     labNotice: 'Die verfügbaren Sprachen unterscheiden sich je nach Experiment.',
     destinationNotice: 'Die verfügbaren Sprachen unterscheiden sich je nach Dienst. Manche Seiten öffnen sich auf Englisch.',
@@ -118,7 +115,6 @@ export const copy = {
     footerBefore: '토널아카데미, 토널라이브러리, 토널아틀라스, 토널랩과 TonalScript 편집기에는 공개 라이선스가 적용되지 않습니다. "TonalScript"와 "TonalPad"(토널패드)는 TonalScript 프로젝트의 이름이며, 라이선스는 이 이름과 로고에 적용되지 않습니다. 음악을 쓰고 연주하려면 ',
     footerLink: 'TonalScript 편집기',
     footerAfter: '를 사용하십시오.',
-    english: '영어 원문',
     academyNotice: '일부 학습 자료는 영어로 제공됩니다.',
     labNotice: '실험에 따라 지원하는 언어가 다릅니다.',
     destinationNotice: '서비스마다 지원 언어가 다릅니다. 일부 페이지는 영어로 열립니다.',
@@ -171,11 +167,11 @@ if (typeof document !== 'undefined') {
     link.href = destinationUrl(link.href, link.dataset.destination, language);
   }
 
-  if (documentLanguages.has(language)) {
+  // The grammar and the AI prompt are published in every language of this page.
+  if (language !== 'en') {
     for (const link of document.querySelectorAll('a[href$="/grammar/GRAMMAR.md"], a[href$="/ai/AI_PROMPT.md"]')) {
       link.href = link.href.replace(/\.md$/, '.' + language + '.md');
-      const note = link.parentElement.querySelector('[data-copy="english"]');
-      if (note) note.hidden = true;
+      link.hreflang = language === 'pt' ? 'pt-BR' : language === 'zh' ? 'zh-CN' : language;
     }
   }
 }
